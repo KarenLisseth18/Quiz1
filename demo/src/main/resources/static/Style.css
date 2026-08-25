@@ -1,0 +1,231 @@
+/* =========================
+   Estilo general
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   Encabezado
+========================= */
+
+header {
+    background: linear-gradient(135deg, #f58e08, #ffad32);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 1.05rem;
+}
+
+
+/* =========================
+   Menú de navegación
+========================= */
+
+nav {
+    background-color: #ffffff;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    color: #444;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #f58e08;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   Contenido principal
+========================= */
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+
+/* =========================
+   Secciones
+========================= */
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+}
+
+section h2 {
+    color: #f58e08;
+    margin-top: 0;
+    border-bottom: 2px solid #f58e08;
+    padding-bottom: 8px;
+}
+
+
+/* =========================
+   Artículos
+========================= */
+
+article {
+    margin-top: 20px;
+}
+
+article h3 {
+    color: #444;
+}
+
+
+/* =========================
+   Listas
+========================= */
+
+ul {
+    padding-left: 25px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   Información adicional
+========================= */
+
+aside {
+    background-color: #eaf4fc;
+    border-left: 5px solid #3498db;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+aside h3 {
+    margin-top: 0;
+    color: #2471a3;
+}
+
+
+/* =========================
+   Botones
+========================= */
+
+button {
+    background-color: #f58e08;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #d97706;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   Pie de página
+========================= */
+
+footer {
+    background-color: #f58e08;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* =========================
+   Diseño responsive
+========================= */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    main {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
